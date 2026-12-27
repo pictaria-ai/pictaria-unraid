@@ -43,7 +43,7 @@ All Pictaria state lives in `/mnt/user/appdata/pictaria` by default. Removing, u
 
 The Community Applications template follows `ghcr.io/pictaria-ai/pictaria-server:latest`. Pictaria advances that tag only for stable releases, so Unraid's normal **Check for Updates** flow can find stable updates. Before updating, follow Pictaria's [backup](https://github.com/pictaria-ai/pictaria-server/blob/main/docs/BACKUP.md) and [upgrade](https://github.com/pictaria-ai/pictaria-server/blob/main/docs/UPGRADING.md) guidance.
 
-For a deliberate rollback, change the Repository field to a published numeric tag such as `ghcr.io/pictaria-ai/pictaria-server:1.1.0`, then apply the change. Use the version and restore procedure documented for the release you are leaving.
+Follow the upgrade guide's [rollback instructions](https://github.com/pictaria-ai/pictaria-server/blob/main/docs/UPGRADING.md#rolling-back). To roll back from Pictaria Server 1.3, stop the container and restore the complete pre-migration snapshot before starting the matching older image. Restoring the snapshot discards changes saved in Pictaria since the upgrade. Changes already written to Immich remain.
 
 Pictaria's built-in backups default to `/data/backups`, which is inside appdata. That protects against application-level problems but not loss of the appdata pool. For off-pool protection, mount a separate Unraid share at `/backups`, set `BACKUP_DIR=/backups`, and adopt it as described in the [built-in backup instructions](https://github.com/pictaria-ai/pictaria-server/blob/main/docs/BACKUP.md#built-in-automatic-backups).
 
