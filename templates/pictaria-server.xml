@@ -18,8 +18,8 @@
   <Category>MediaApp:Photos</Category>
   <ExtraSearchTerms>Immich photo AI enrichment curation smart albums frame</ExtraSearchTerms>
   <Requires>Pictaria Server 1.3 is built and tested for Immich 4 and newer. The newest Immich release it has been tested with is Immich 4.0.1. It still connects to Immich 2 and 3, but it is no longer tested on them, so some features may not work there. Use an Immich URL the container can reach. When Immich runs on this Unraid server, use the server's LAN IP and Immich's published port rather than localhost. Immich Tags must be enabled for Pictaria's tag-backed features.</Requires>
-  <Changes>Pictaria Server 1.3.1 changes some startup, backup and error messages so they no longer quote file contents or setting values. If you have shared a Pictaria Server log or error message that contains "Refusing to start" or "is an invalid header value", check it for an API key or password, or part of one, and replace any you find. Pictaria Server 1.3.0 added Claude as an AI provider and raised the limit to 500 location groups. Back up before upgrading. Rolling back from 1.3 to 1.2 requires the complete pre-migration snapshot.</Changes>
-  <Date>2026-12-27</Date>
+  <Changes>Pictaria Server 1.4.0 learns which Immich account owns each photo, on Immich 4 and newer. AI tags, captions and Curate decisions for another account's photos now wait instead of failing, and Enrich, Settings and Curate show how many are waiting. The first Daily Enrich or Library sweep after the update reads the whole library list once. Back up before updating. This update migrates stored data, so going back to 1.3.1 requires the complete pre-migration snapshot.</Changes>
+  <Date>2026-12-31</Date>
   <License>AGPL-3.0-only</License>
 
   <Screenshot>https://raw.githubusercontent.com/pictaria-ai/pictaria-server/main/docs/images/server-insights-timeline.png</Screenshot>
